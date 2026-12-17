@@ -1,4 +1,2 @@
-###### <p align = "center"> <img width="365" height="34" alt="image" src="https://github.com/user-attachments/assets/a5929e1a-e201-402c-9c6b-0bf3bee4cf8e" />
 
-
-<p align = "center"> <img width="736" height="414" alt="ᴍᴏɴᴛᴀɢᴜᴇ" src="https://github.com/user-attachments/assets/1592331b-b52f-4985-8517-73d3f64ccb5c" />
+<p align = "center"> <img width="500" height="500" alt="LIB6437" src="https://github.com/user-attachments/assets/0c3af93e-d209-449f-9739-af13a3deab1a" />
