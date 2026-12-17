@@ -1,2 +1,2 @@
 
-<p align = "center"> <img width="500" height="500" alt="LIB6437" src="https://github.com/user-attachments/assets/0c3af93e-d209-449f-9739-af13a3deab1a" />
+<p align = "center"> <img width="600" height="338" alt="download (7)" src="https://github.com/user-attachments/assets/9537f827-0e60-4e89-a227-053ac015a47e" />
